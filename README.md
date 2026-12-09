@@ -18,6 +18,10 @@ This repository collects code and notes from my research projects.
 - Code accompanying my published work will be released here.
 - Work that is currently under review is intentionally not included yet; it will appear here once decisions are out.
 
+## Projects
+
+- **[DAMP-Mamba](damp-mamba/)** — few-shot recognition of underwater fish species on AQUA20 / Fish4Knowledge: a frozen MambaVision-T backbone with a trainable multi-scale head (foreground token selection, background suppression, prototype + local Top-K matching). Code, data-preparation scripts and reported result tables included.
+
 ## Background
 
 - B.Sc. in Computer Science (in progress), Northeastern University, Qinhuangdao
