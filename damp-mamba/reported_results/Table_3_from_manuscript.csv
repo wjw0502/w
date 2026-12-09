@@ -1,0 +1,7 @@
+﻿Method,1-shot,3-shot,5-shot
+ConvNeXt-T + ProtoNet,44.22±0.49,61.00±0.45,67.61±0.41
+ResNet-50 + ProtoNet,42.24±0.49,58.24±0.44,64.26±0.42
+Swin-T + ProtoNet,43.25±0.47,59.65±0.45,66.01±0.41
+ViT-B/16 + ProtoNet,36.62±0.44,51.09±0.45,57.89±0.44
+Raw MambaVision + ProtoNet,39.75±0.47,55.36±0.45,61.96±0.43
+DAMP-Mamba,87.33±0.37,93.48±0.22,94.26±0.19
